@@ -1,0 +1,33 @@
+{
+  "$schema": "https://example.com/schemas/sigil-alpha-manifest-v1.json",
+  "name": "sigil-alpha-preview",
+  "version": "0.1.0-alpha",
+  "description": "Local-first memory preview with synthetic sample data",
+  "python": ">=3.11,<3.13",
+  "env_defaults": {
+    "SIGIL_DATA_DIR": "./data"
+  },
+  "steps": [
+    {
+      "id": "create-venv",
+      "action": "venv",
+      "path": ".venv",
+      "python": "python3"
+    },
+    {
+      "id": "install-deps",
+      "action": "pip_install",
+      "requirements": "requirements.txt"
+    },
+    {
+      "id": "bootstrap-sample-data",
+      "action": "run",
+      "cmd": ".venv/bin/python bootstrap_sample_data.py"
+    },
+    {
+      "id": "verify",
+      "action": "run",
+      "cmd": ".venv/bin/python verify.py"
+    }
+  ]
+}

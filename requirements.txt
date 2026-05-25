@@ -1,0 +1,9 @@
+# Sigil alpha preview — minimal dependencies for read-only recall.
+#
+# No external packages are required for this preview:
+# sqlite3 and urllib are provided by the Python standard library.
+#
+# Future versions may add:
+# - an HTTP client for optional services
+# - vector math libraries for semantic search
+# - protocol server support for remote tools
