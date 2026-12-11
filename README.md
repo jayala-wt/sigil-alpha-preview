@@ -1,3 +1,8 @@
+> **Archived (December 2026).** This was the public preview from Phase 1 of the Ayala
+> Sigil research, which is now concluded. The code still runs as a small example of
+> local SQLite FTS5 memory, but it is no longer developed. What held up and what did not:
+> [Phase 1 closure report](https://osf.io/bvy3q/). New work continues in Phase 2.
+
 # Sigil Alpha Preview
 
 Sigil is a local-first memory experiment for AI workflows.
